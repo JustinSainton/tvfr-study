@@ -1,0 +1,9 @@
+{
+  "platforms": ["apple", "android"],
+  "apple": {
+    "modules": ["AppleIntelligenceModule"]
+  },
+  "android": {
+    "modules": ["expo.modules.appleintelligence.AppleIntelligenceModule"]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "apple-intelligence",
+  "version": "0.1.0",
+  "description": "Local Expo module bridging Apple Foundation Models (iOS 26+) for on-device LLM personalization.",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "author": "",
+  "license": "MIT",
+  "homepage": "",
+  "private": true
+}
